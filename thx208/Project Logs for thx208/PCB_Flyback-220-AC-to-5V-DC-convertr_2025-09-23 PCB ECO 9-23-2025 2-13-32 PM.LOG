@@ -1,0 +1,277 @@
+Removed Pin From Net: NetName=GND Pin=C7-2
+Removed Pin From Net: NetName=GND Pin=D5-2
+Removed Pin From Net: NetName=GND Pin=R5-1
+Removed Pin From Net: NetName=GND Pin=U3-10
+Removed Pin From Net: NetName=GND Pin=U4-3
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found CAP-8*12.5
+Change Footprint: Footprint Not Found CAP-D4.0XF1.5
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found CAP-8*12.5
+Change Footprint: Footprint Not Found BRIDGE-MBS
+Change Component Footprint: Designator=D3 Old Footprint=DO-15_BD3.1-L6.7-P10.70-D0.9-FD New Footprint=DO-15
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found LL34
+Change Footprint: Footprint Not Found SOP-8(PIN6-Q)
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found 0805
+Change Footprint: Footprint Not Found SOT-23(SOT-23-3)
+Change Footprint: Footprint Not Found SOP-4_P1.27
+Change Component Comment : Designator=D2 Old Comment=1N4745A (?) ??????????? New Comment=TL431
+Change Component Comment : Designator=R6 Old Comment=1? New Comment=5.6K
+Change Component Comment : Designator=R5 Old Comment=2.4K New Comment=2.2K
+Change Component Comment : Designator=R7 Old Comment=2.4 ? New Comment=2.2M
+Change Component Comment : Designator=R4 Old Comment=2.4? New Comment=150R
+Change Component Comment : Designator=C2 Old Comment=2A223J New Comment=10nF
+Change Component Comment : Designator=R2 Old Comment=2 ??? New Comment=0R
+Change Component Comment : Designator=C1 Old Comment=4.7uF 400V New Comment=4.7uF/400V
+Change Component Comment : Designator=R3 Old Comment=10? New Comment=10K
+Change Component Comment : Designator=D5 Old Comment=19-21/BHC-AP1Q2/4T New Comment=1N4148
+Change Component Comment : Designator=C3 Old Comment=22pF New Comment=22uF
+Change Component Comment : Designator=C4 Old Comment=22pF New Comment=1000uF/10V
+Change Component Comment : Designator=C6 Old Comment=22uF New Comment=10nF
+Change Component Comment : Designator=R1 Old Comment=101k New Comment=0R
+Change Component Comment : Designator=C7 Old Comment=470 uF 16V New Comment=330pF
+Change Component Comment : Designator=U1 Old Comment=EL357N(C) New Comment=THX208
+Change Component Comment : Designator=D3 Old Comment=SR2100 New Comment=SR260
+Change Component Comment : Designator=U2 Old Comment=THX208 New Comment=ACPL-217-56AE
+Change Component Comment : Designator=C5 Old Comment=???????? 330 ?? New Comment=100nF
+Change component parameters: Designator = "C1" ("C1"); Footprint = "CAP-TH_BD10.0-P5.00-D1.0-FD"; UniqueID = "\ggeb4693cfd16d534cd" ("\ggeb4693cfd16d534cd")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "HONOR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "UD2G4R7M0812"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "UD2G4R7M0812"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C88705"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C2" ("C2"); Footprint = "2A223J"; UniqueID = "\ggea2c5d49bc5dde298" ("\ggea2c5d49bc5dde298")
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "Cap_0805_EU"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C3" ("C3"); Footprint = "C0603"; UniqueID = "\ggecc82bf2c2e22e605" ("\ggecc82bf2c2e22e605")
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ValuePro"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "22uF 25V 4*7"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "22uF 25V 4*7"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C43840"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C4" ("C4"); Footprint = "C0603"; UniqueID = "\gge3a68d3ddabf48558" ("\gge3a68d3ddabf48558")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "HONOR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "UD2G4R7M0812"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Capacitance"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "UD2G4R7M0812"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C88705"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C5" ("C5"); Footprint = "2A223J"; UniqueID = "\ggeddba3c46cf8b8e66" ("\ggeddba3c46cf8b8e66")
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "Cap_0805_EU"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C6" ("C6"); Footprint = "EL. CAP. 100UF 50V"; UniqueID = "\ggeab4a8fe24fad9fe4" ("\ggeab4a8fe24fad9fe4")
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "Cap_0805_EU"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C7" ("C7"); Footprint = "CAP-TH_BD10.0-P5.00-D1.0-FD"; UniqueID = "\gge48d2dd422533522c" ("\gge48d2dd422533522c")
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value(F)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "Cap_0805_EU"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D1" ("D1"); Footprint = "DBS_L8.4-W6.4-P5.10-LS10.2-TL"; UniqueID = "\gge6eb2f7ba7a12821c" ("\gge6eb2f7ba7a12821c")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Jingdao"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "MB6S"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C108829"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D2" ("D2"); Footprint = "SMB_L4.6-W3.6-LS5.3-RD"; UniqueID = "\ggecca08e5caf06c018" ("\ggecca08e5caf06c018")
+Change component parameters (AddParameter): Name = "image"; Value = "//image.lceda.cn/szlcsc/C41283.jpg"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Assembly"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "TI"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "TL431BIDBZR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SMT Type"; Value = "Extend"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "U"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C41283"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D3" ("D3"); Footprint = "DO-15_BD3.1-L6.7-P10.70-D0.9-FD"; UniqueID = "\gge81689f1d3303caec" ("\gge81689f1d3303caec")
+Change component parameters (AddParameter): Name = "image"; Value = "//image.lceda.cn/szlcsc/C40892.jpg"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "MDD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "SR260"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C40892"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D5" ("D5"); Footprint = "LED0603-R-BI"; UniqueID = "\ggeaa27cf4c2f614704" ("\ggeaa27cf4c2f614704")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Tak Cheong"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "TCLL914BTR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C261182"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R1" ("R1"); Footprint = "R0603"; UniqueID = "\gge353b166cc2dee846" ("\gge353b166cc2dee846")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ResistorToday"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "PTFR0805B120KN9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "PTFR0805B120KN9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C351616"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R2" ("R2"); Footprint = "R0603"; UniqueID = "\gge6f63fc6711cfa315" ("\gge6f63fc6711cfa315")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ResistorToday"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C351539"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R3" ("R3"); Footprint = "R0603"; UniqueID = "\ggefe89d0632cfce75f" ("\ggefe89d0632cfce75f")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ResistorToday"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C351539"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R4" ("R4"); Footprint = "R0603"; UniqueID = "\ggefdc86a4b576d9e98" ("\ggefdc86a4b576d9e98")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ResistorToday"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C351539"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R5" ("R5"); Footprint = "R0603"; UniqueID = "\gge9cdd622c9eeecfe7" ("\gge9cdd622c9eeecfe7")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ResistorToday"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C351539"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6" ("R6"); Footprint = "R0603"; UniqueID = "\ggee06ccd13940482ac" ("\ggee06ccd13940482ac")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ResistorToday"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C351539"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R7" ("R7"); Footprint = "R0603"; UniqueID = "\ggeba2c6d155e7fd301" ("\ggeba2c6d155e7fd301")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ResistorToday"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "nameAlias"; Value = "Value"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spiceSymbolName"; Value = "PTFR0805B9K10N9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C351539"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U1" ("U1"); Footprint = "OPTO-SMD-4_L4.4-W4.1-P2.54-LS7.0-TL"; UniqueID = "\gge1bdc0ab44f99f92d" ("\gge1bdc0ab44f99f92d")
+Change component parameters (AddParameter): Name = "Contributor"; Value = "mzlzf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "THX"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "U"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C236986"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U2" ("U2"); Footprint = "SOP-8_6P-L4.9-W3.9-P1.27-LS6.0-BL-PE"; UniqueID = "\gge48f0ae2437312dae" ("\gge48f0ae2437312dae")
+Change component parameters (AddParameter): Name = "LCSC Assembly"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "AVAGO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "ACPL-217-56AE"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SMT Type"; Value = "Extend"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "spicePre"; Value = "U"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C33184"; VariantName = "[No Variations]"
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found RAD-0.1
+Add component: Footprint Not Found SMA(DO-214AC)
+Add component: Footprint Not Found CHIPLED_1206
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found TDK PC40
+Added Pin To Net: NetName=GND Pin=D1-4
+Add Pin To Net: Unknown Pin: Pin U1-5
+Add Pin To Net: Unknown Pin: Pin U6-1
+Added Pin To Net: NetName=Net3.3V+_P Pin=C4-1
+Added Pin To Net: NetName=Net3.3V+_P Pin=D3-2
+Added Pin To Net: NetName=Net3.3V+_P Pin=R4-2
+Added Pin To Net: NetName=Net3.3V+_P Pin=R5-2
+Added Net: Name=Net3.3V+_P
+Added Pin To Net: NetName=Net3.3V-_P Pin=C4-2
+Added Pin To Net: NetName=Net3.3V-_P Pin=R6-1
+Added Pin To Net: NetName=Net3.3V-_P Pin=U2-2
+Added Net: Name=Net3.3V-_P
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=D1-2
+Added Pin To Net: NetName=NetC1_1 Pin=R2-2
+Added Net: Name=NetC1_1
+Added Pin To Net: NetName=NetC1_2 Pin=C1-2
+Added Pin To Net: NetName=NetC1_2 Pin=C2-1
+Added Pin To Net: NetName=NetC1_2 Pin=C3-2
+Added Pin To Net: NetName=NetC1_2 Pin=C6-1
+Added Pin To Net: NetName=NetC1_2 Pin=C7-1
+Added Pin To Net: NetName=NetC1_2 Pin=R3-2
+Added Pin To Net: NetName=NetC1_2 Pin=U2-3
+Added Net: Name=NetC1_2
+Added Pin To Net: NetName=NetC2_2 Pin=C2-2
+Added Pin To Net: NetName=NetC2_2 Pin=R3-1
+Added Pin To Net: NetName=NetC2_2 Pin=U1-4
+Added Pin To Net: NetName=NetC2_2 Pin=U2-4
+Added Net: Name=NetC2_2
+Added Pin To Net: NetName=NetC3_1 Pin=C3-1
+Added Pin To Net: NetName=NetC3_1 Pin=D5-2
+Added Pin To Net: NetName=NetC3_1 Pin=U1-3
+Added Net: Name=NetC3_1
+Added Pin To Net: NetName=NetC5_1 Pin=C5-1
+Added Pin To Net: NetName=NetC5_1 Pin=D2-2
+Added Net: Name=NetC5_1
+Added Pin To Net: NetName=NetC5_2 Pin=C5-2
+Added Pin To Net: NetName=NetC5_2 Pin=D2-1
+Added Pin To Net: NetName=NetC5_2 Pin=R5-1
+Added Pin To Net: NetName=NetC5_2 Pin=R6-2
+Added Net: Name=NetC5_2
+Added Pin To Net: NetName=NetC6_2 Pin=C6-2
+Added Pin To Net: NetName=NetC6_2 Pin=R7-1
+Added Pin To Net: NetName=NetC6_2 Pin=U1-1
+Added Net: Name=NetC6_2
+Added Pin To Net: NetName=NetC7_2 Pin=C7-2
+Added Pin To Net: NetName=NetC7_2 Pin=U1-2
+Added Net: Name=NetC7_2
+Added Net: Name=NetC8_2
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=R1-2
+Added Net: Name=NetD1_1
+Added Pin To Net: NetName=NetD1_3 Pin=D1-3
+Added Net: Name=NetD1_3
+Added Pin To Net: NetName=NetD3_1 Pin=D3-1
+Added Net: Name=NetD3_1
+Added Pin To Net: NetName=NetD5_1 Pin=D5-1
+Added Net: Name=NetD5_1
+Added Net: Name=NetD6_1
+Added Net: Name=NetLED1_C
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=R7-2
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR4_1 Pin=R4-1
+Added Pin To Net: NetName=NetR4_1 Pin=U2-1
+Added Net: Name=NetR4_1
+Added Class: Name=THX208-power-supply-AC-85-265V-DC-3.3-24V_2025-09-22
+Added Rule: Name=Schematic Supply Nets

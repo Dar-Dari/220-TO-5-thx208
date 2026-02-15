@@ -1,0 +1,61 @@
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found CAP-8*12.5
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found CAP-D4.0XF1.5
+Add component: Footprint Not Found CAP-8*12.5
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found RAD-0.1
+Add component: Footprint Not Found BRIDGE-MBS
+Add component: Footprint Not Found SOT-23(SOT-23-3)
+Added Component: Designator=D3(DO-15)
+Add component (AddParameter): Name = "image"; Value = "//image.lceda.cn/szlcsc/C40892.jpg"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "MDD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "SR260"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "spicePre"; Value = "D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C40892"; VariantName = "[No Variations]"
+Add component: Footprint Not Found LL34
+Add component: Footprint Not Found SMA(DO-214AC)
+Add component: Footprint Not Found CHIPLED_1206
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found 0805
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found CON_PAD_ROUND_1.02MM
+Add component: Footprint Not Found SOP-8(PIN6-Q)
+Add component: Footprint Not Found SOP-4_P1.27
+Add component: Footprint Not Found TDK PC40
+Added Net: Name=GND
+Added Pin To Net: NetName=Net3.3V+_P Pin=D3-2
+Added Net: Name=Net3.3V+_P
+Added Net: Name=Net3.3V-_P
+Added Net: Name=NetC1_1
+Added Net: Name=NetC1_2
+Added Net: Name=NetC2_2
+Added Net: Name=NetC3_1
+Added Net: Name=NetC5_1
+Added Net: Name=NetC5_2
+Added Net: Name=NetC6_2
+Added Net: Name=NetC7_2
+Added Net: Name=NetC8_2
+Added Net: Name=NetD1_1
+Added Net: Name=NetD1_3
+Added Pin To Net: NetName=NetD3_1 Pin=D3-1
+Added Net: Name=NetD3_1
+Added Net: Name=NetD5_1
+Added Net: Name=NetD6_1
+Added Net: Name=NetLED1_C
+Added Net: Name=NetR1_1
+Added Net: Name=NetR2_1
+Added Net: Name=NetR4_1
+Added Class: Name=THX208-power-supply-AC-85-265V-DC-3.3-24V_2025-09-22
+Added Rule: Name=Schematic Supply Nets
